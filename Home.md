@@ -16,3 +16,7 @@ New-Aduser
 Asennushakemisto | C:\ProgramFiles\HuuhaaSofta
 Käyttäjätunnus | MattiMeikäläinen
 Salasana | Q2werty
+
+## Ohjelmistot
+Koneeseen on asennettu seuraavat sovellukset:
+* ShareX [lataus linkki](https://github.com/ShareX/ShareX/releases/tag/v14.1.0)
