@@ -10,3 +10,9 @@ $credentials = Get-Credentials
 $File = "C:\Users\EL\Documents\Käyttäjät.csv"
 New-Aduser
 ```
+
+| Asetus | Arvo |
+|---|---|
+Asennushakemisto | C:\ProgramFiles\HuuhaaSofta
+Käyttäjätunnus | MattiMeikäläinen
+Salasana | Q2werty
