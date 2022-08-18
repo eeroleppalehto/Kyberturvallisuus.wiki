@@ -20,3 +20,8 @@ Salasana | Q2werty
 ## Ohjelmistot
 Koneeseen on asennettu seuraavat sovellukset:
 * ShareX [lataus linkki](https://github.com/ShareX/ShareX/releases/tag/v14.1.0)
+
+![ShareX_KCYuJ1MT1T](https://user-images.githubusercontent.com/111079111/185346635-c365f54a-d20d-467e-87a3-b926b43bc1b9.png)
+
+> :warning: Sovelluksen asennus on syytä tehdä pääkäyttäjänä, koska muuten xxx ei toimi oikein
+
