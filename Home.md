@@ -4,5 +4,7 @@
 
 Tietoturvallisuuden ja tietosuojan harjoitukset tehdään virtuaaliympäristössä:
 
-![Verkkoympäristö](https://user-images.githubusercontent.com/111079111/186591446-af67cfd2-b501-44ad-a856-8a90265aae8d.png)
+![Verkkoympäristö](https://github.com/eeroleppalehto/Kyberturvallisuus/blob/main/docs/Pictures/verkkoymp%C3%A4rist%C3%B6.png)
+
+
 
