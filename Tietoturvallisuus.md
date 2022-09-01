@@ -58,3 +58,5 @@ Organisaation ylin johto määrittelee huväsyttävän riskin rajat eli kuinka y
 # RASEKON:n tietojärjesdtelmät
 
 Rasekolla on n. 400 yksittäistä työasmaa, joitakin omia palvelimia sekä pilveen sijoitettuja teitojärjestelmiä. RASEKON:n tietotekniset palvelut ylläpitävät kampusalueen verkkoja. Internet- yhteyksistä vastaa 3 vuoden välein kilpailutettava operaattori.
+
+![Rasekon Tietojärjestelmät](https://github.com/eeroleppalehto/Kyberturvallisuus/blob/main/docs/Pictures/RasekonTietoj%C3%A4rjestelm%C3%A4t.png)
