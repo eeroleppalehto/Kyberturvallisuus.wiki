@@ -17,6 +17,7 @@ Tiedot ovat paikkaansa pitäviä ja liittyvät toisiinsa oikealla tavalla.
 Tiedot ovat tarvitsijan saatavilla järjellisessä ajassa. Tiedot eivät pääse häviämään tai yhteydet tietovarastoihin eivät katkea liian pitkäksi ajaksi.
 
 ## Pääsynvalvonta
+Ulkopuoliset henkilöt eivät pääse luvatta käyttämään laitteistoja tai tietoverkkoja.
 
 
 
