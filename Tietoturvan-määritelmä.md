@@ -19,5 +19,7 @@ Tiedot ovat tarvitsijan saatavilla järjellisessä ajassa. Tiedot eivät pääse
 ## Pääsynvalvonta
 Ulkopuoliset henkilöt eivät pääse luvatta käyttämään laitteistoja tai tietoverkkoja.
 
+## Kiistämättömyys
+Tiedetään kuka tietojärjestelmiä käyttää ja voidaan osoittaa kuka teki muutoksia tietoihin tai katseli niitä.
 
 
