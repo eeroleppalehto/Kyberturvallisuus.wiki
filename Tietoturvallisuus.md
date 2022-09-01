@@ -36,3 +36,11 @@ Mitä vahingon tapahtumian aiheuttaa organisaatiolle. Luokitus apuna:
 * Sietämätön riski
 
 Luokitus voi olla moniportainen tai yksinkertaistettu, kuten edellä.
+
+## Riskin realisoitumisen todennäköisyys
+Miten usein riski todennäköisesti realisoituu esim. 
+
+* Äärimmäisen harvoin 0 pistettä
+* n. viiden vuoden sisällä 1 pistettä
+* Vuoden parin välein 2 pistettä
+* Useammin 3 pistettä
