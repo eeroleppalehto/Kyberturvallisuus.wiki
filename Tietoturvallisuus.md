@@ -22,5 +22,17 @@ Ulkopuoliset henkilöt eivät pääse luvatta käyttämään laitteistoja tai ti
 ## Kiistämättömyys
 Tiedetään kuka tietojärjestelmiä käyttää ja voidaan osoittaa kuka teki muutoksia tietoihin tai katseli niitä.-> lokijärjestelmät ja sähköinen tunnistus eli autentikaatio (authentication)
 
-# Riskien hallinta
-Tietoturvallisuuden ylläpito on osa riskien hallintaa. Siihen kuuluu riskien 
+# Riskienhallinta
+Tietoturvallisuuden ylläpito on osa riskien hallintaa. Siihen kuuluu riskien tunnistaminen (etsiminen), niiden vaikutusten arviointi (mitä vaikuttaa, jos vahinko tapahtuu) sekä miten riskeihin reagoidaan (counter measures). 
+
+## Riskikartoitus
+Mitä vahinkoja on tapahtunut ja mitä voisi tapahtua -> realisoituneet riskit ja potentiaaliset riskit
+
+## Vaikutusten arvionti
+Mitä vahingon tapahtumian aiheuttaa organisaatiolle. Luokitus apuna:
+
+* Hyväksyttävä riski
+* Tavanomainen riski
+* Sietämätön riski
+
+Luokitus voi olla moniportainen tai yksinkertaistettu, kuten edellä.
