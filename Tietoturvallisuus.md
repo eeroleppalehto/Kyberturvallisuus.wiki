@@ -45,7 +45,7 @@ Miten usein riski todennäköisesti realisoituu esim.
 * Vuoden-parin välein 2 pistettä
 * Useammin 3 pistettä
 
-[https://github.com/eeroleppalehto/Kyberturvallisuus/blob/main/docs/Pictures/RiskienEvaluointiTaulukko.png](https://github.com/eeroleppalehto/Kyberturvallisuus/blob/main/docs/Pictures/RiskienEvaluointiTaulukko.png)
+![Kuva](https://github.com/eeroleppalehto/Kyberturvallisuus/blob/main/docs/Pictures/RiskienEvaluointiTaulukko.png)
 
 Organisaation ylin johto määrittelee huväsyttävän riskin rajat eli kuinka yleinen tai vaikutuksiltaan suuri riski voidaan hyväksyä.
 
