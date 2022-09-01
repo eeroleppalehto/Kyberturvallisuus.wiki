@@ -49,4 +49,9 @@ Miten usein riski todennäköisesti realisoituu esim.
 
 Organisaation ylin johto määrittelee huväsyttävän riskin rajat eli kuinka yleinen tai vaikutuksiltaan suuri riski voidaan hyväksyä.
 
-##
+## Riskeihin varautuminen
+
+* Hyväksyttävä riski, otetaan tietoisesti riski, koska vahinko on vaaraton tai äärimäisen harvinainen
+* PPienenetään riskiä, tehdään varotoimenpiteitä, ettei vahinkoa sattuisi -> varaudutaan
+* Siirretään riski jonkun muun kannettavaksi -> ulkoistaminen tai vastuuvakuutukset
+
