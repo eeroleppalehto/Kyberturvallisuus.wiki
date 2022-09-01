@@ -2,7 +2,7 @@
 
 Tietoturvan klassinen määritelmään kuuluu 3 osa-aluetta:
 1. Luottameksullisuus (Confidentality)
-". Eheys (Integrity)
+2. Eheys (Integrity)
 3. Käytettävyys (Availability)
 
 Nykyisin ajatellaan, että näiden lisäksi on huolehdittava myös
@@ -26,7 +26,7 @@ Tiedetään kuka tietojärjestelmiä käyttää ja voidaan osoittaa kuka teki mu
 Tietoturvallisuuden ylläpito on osa riskien hallintaa. Siihen kuuluu riskien tunnistaminen (etsiminen), niiden vaikutusten arviointi (mitä vaikuttaa, jos vahinko tapahtuu) sekä miten riskeihin reagoidaan (counter measures). 
 
 ## Riskikartoitus
-Mitä vahinkoja on tapahtunut ja mitä voisi tapahtua -> realisoituneet riskit ja potentiaaliset riskit
+Mitä vahinkoja on tapahtunut ja mitä voisi tapahtua -> realisoituneet riskit ja potentiaaliset riskit sekä tulevaisuus eli uhkakuvat
 
 ## Vaikutusten arvionti
 Mitä vahingon tapahtumian aiheuttaa organisaatiolle. Luokitus apuna:
