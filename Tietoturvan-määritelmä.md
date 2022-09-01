@@ -20,6 +20,4 @@ Tiedot ovat tarvitsijan saatavilla järjellisessä ajassa. Tiedot eivät pääse
 Ulkopuoliset henkilöt eivät pääse luvatta käyttämään laitteistoja tai tietoverkkoja.
 
 ## Kiistämättömyys
-Tiedetään kuka tietojärjestelmiä käyttää ja voidaan osoittaa kuka teki muutoksia tietoihin tai katseli niitä.
-
-
+Tiedetään kuka tietojärjestelmiä käyttää ja voidaan osoittaa kuka teki muutoksia tietoihin tai katseli niitä.-> lokijärjestekmät ja sähköinen  tunnsitius eli autentikaatio (authentication)
