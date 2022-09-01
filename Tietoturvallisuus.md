@@ -60,3 +60,10 @@ Organisaation ylin johto määrittelee huväsyttävän riskin rajat eli kuinka y
 Rasekolla on n. 400 yksittäistä työasmaa, joitakin omia palvelimia sekä pilveen sijoitettuja teitojärjestelmiä. RASEKON:n tietotekniset palvelut ylläpitävät kampusalueen verkkoja. Internet- yhteyksistä vastaa 3 vuoden välein kilpailutettava operaattori.
 
 ![Rasekon Tietojärjestelmät](https://github.com/eeroleppalehto/Kyberturvallisuus/blob/main/docs/Pictures/RasekonTietoj%C3%A4rjestelm%C3%A4t.png)
+
+## Riskikartoitus
+Tehtävänäsi on lähteä ryhmäsi kanssa miettimään riskejä:
+* "Mikä tapahtuma voisi vaarantaa tietoturvallisuuden?"
+* "Mihin tietoturvallisuuden osa-alueeseen tai -alueisiin se vaikuttaisi?"
+
+Kartoituksen apuvälineenä käytetään miellekarttoja (mind mao), jolloin tapahtumien (incident) väliset yhteydet saadaan näkyviin.
