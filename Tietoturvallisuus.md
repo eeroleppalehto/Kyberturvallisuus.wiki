@@ -20,4 +20,7 @@ Tiedot ovat tarvitsijan saatavilla järjellisessä ajassa. Tiedot eivät pääse
 Ulkopuoliset henkilöt eivät pääse luvatta käyttämään laitteistoja tai tietoverkkoja.
 
 ## Kiistämättömyys
-Tiedetään kuka tietojärjestelmiä käyttää ja voidaan osoittaa kuka teki muutoksia tietoihin tai katseli niitä.-> lokijärjestekmät ja sähköinen  tunnsitius eli autentikaatio (authentication)
+Tiedetään kuka tietojärjestelmiä käyttää ja voidaan osoittaa kuka teki muutoksia tietoihin tai katseli niitä.-> lokijärjestelmät ja sähköinen tunnistus eli autentikaatio (authentication)
+
+# Riskien hallinta
+Tietoturvallisuuden ylläpito on osa riskien hallintaa. Siihen kuuluu riskien 
