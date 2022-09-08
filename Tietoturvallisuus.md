@@ -55,7 +55,7 @@ Organisaation ylin johto määrittelee huväsyttävän riskin rajat eli kuinka y
 * **Pienenetään** riskiä, tehdään varotoimenpiteitä, ettei vahinkoa sattuisi -> varaudutaan
 * Siirretään riski jonkun muun kannettavaksi -> ulkoistaminen tai vastuuvakuutukset
 
-# RASEKON:n tietojärjesdtelmät
+# RASEKON:n tietojärjestelmät
 
 Rasekolla on n. 400 yksittäistä työasmaa, joitakin omia palvelimia sekä pilveen sijoitettuja teitojärjestelmiä. RASEKON:n tietotekniset palvelut ylläpitävät kampusalueen verkkoja. Internet- yhteyksistä vastaa 3 vuoden välein kilpailutettava operaattori.
 
