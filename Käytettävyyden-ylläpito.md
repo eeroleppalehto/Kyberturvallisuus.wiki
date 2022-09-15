@@ -1,6 +1,6 @@
 # Käytettävyyden ylläpito
 
-[github.com/Raision-seudun-koulutuskuntayhtyma/Kyberturva2/wiki](github.com/Raision-seudun-koulutuskuntayhtyma/Kyberturva2/wiki)
+[github.com/Raision-seudun-koulutuskuntayhtyma/Kyberturva2/wiki/Käytettävyyden-ylläpito](github.com/Raision-seudun-koulutuskuntayhtyma/Kyberturva2/wiki/Käytettävyyden-ylläpito)
 
 ## Varmuuskopiot
 Varmuuskopioinnin suunittelussa huomioitava:
