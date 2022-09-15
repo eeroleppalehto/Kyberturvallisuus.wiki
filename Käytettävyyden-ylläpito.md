@@ -31,3 +31,4 @@ Varmistusten välillä muuttuneet tiedot eivät sisälly varmuuskopioihin. Niide
 
 Palautus: Täysvarmistus + viimeinen differentiaalikopio / kaikki inkrementiaalikopiot + häntäloki (tail log)
 
+**Palauttamista pitää säännölisesti testata testiympäristössä**, varmistusmedian sisältö pitää myös verrata alkuperäiseen mediaan -> verify.
