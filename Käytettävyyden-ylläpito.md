@@ -23,3 +23,4 @@ Palauttaminen:
 
 Varmistusten välillä muuttuneet tiedot eivät sisälly varmuuskopioihin. Niiden säilymistä voidaan turvata:
 1. Vikasietoisilla levyalijärjestelmillä -> **RAID** (Redundant Array of Inexpensive Disks)
+[Standard_RAID_levels](https://en.wikipedia.org/wiki/Standard_RAID_levels)
