@@ -39,10 +39,10 @@ Tietokantapalvelimien keskitettyä hallintaa varte luotiin seuraavat tunnukset:
 
 | Name | Type | Description |
 |---|---|---|
-DBAgent | User | 	
-DBAnalysis | User | 	
-DBIntegration | User | 		
-DBServer | User | 		
+DBAgent | User | Hallinta-agentti
+DBAnalysis | User | SQL Server Analysis Service
+DBIntegration | User | SQL Intgration Service (SIS)
+DBServer | User | SQL Server database engine
 
 
 ## Palomuuri
