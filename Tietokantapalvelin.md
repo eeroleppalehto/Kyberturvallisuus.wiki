@@ -47,7 +47,7 @@ DBServer | User | SQL Server database engine
 
 Kaikien palvelutunnusten salasana on `Q2werty`.
 
-
+Palvelutunnukset voidaan luoda käyttämällä [ tästä linkkiä](https://github.com/eeroleppalehto/Kyberturvallisuus/blob/main/Palvelutilit.txt)
 
 ## Palomuuri
 Tietokantapalvelimen paikalliseen palomuuriin on tehtysääntö `SQL Server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`
@@ -55,3 +55,20 @@ Tietokantapalvelimen paikalliseen palomuuriin on tehtysääntö `SQL Server`, jo
 | Name | Group | Profile | Enabled | Action | Override | Program | Local Address | Remote Address | Protocol | Local Port | Remote Port | Authorized Users | Authorized Computers | Authorized Local Principals | Local User Owner | Application Package |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SQL Server | | Domain | Yes |    Allow | No | Any | Any | Any | TCP | 1433 | Any | Any | Any | Any | Any | Any |
+
+## SQL Server protokollat
+Palvelimella käytössä seuraavat protokollat:
+
+| Protocol Name | Status |
+| --- | --- |
+Shared Memory | Enabled
+Named Pipes | Enabled
+TCP/IP | Enabled
+
+Management Studio ja muut asiakasohjelmistot käyttävät seuraavia protokollia:
+
+| Name | Order | Enabled |
+| --- | --- | --- |
+Shared Memory | 1 | Enabled
+TCP/IP | 2 | Enabled
+Named Pipes | 3 | Enabled
