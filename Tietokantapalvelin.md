@@ -29,7 +29,8 @@ Lokihakemisto: `C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Lo
 Väliaikaishakemisto: `C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Temp`
 Varmuuskopiot: `C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Backup`
 
-Asennuksen iniliasaatiotieodosto: C:\Program Files\Microsoft SQL Server\150\Setup Bootstrap\Log\20220922_112530\ConfigurationFile.ini
+Asennuksen iniliasaatiotieodosto: 
+`C:\Program Files\Microsoft SQL Server\150\Setup Bootstrap\Log\20220922_112530\ConfigurationFile.ini`
 ```
 
 Täydellinen konfirugaatio [tästä](https://github.com/eeroleppalehto/Kyberturvallisuus/blob/main/SQLServerConfiguration.txt) linkistä.
