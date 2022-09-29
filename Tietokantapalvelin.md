@@ -34,6 +34,17 @@ Asennuksen iniliasaatiotieodosto: C:\Program Files\Microsoft SQL Server\150\Setu
 
 Täydellinen konfirugaatio [tästä](https://github.com/eeroleppalehto/Kyberturvallisuus/blob/main/SQLServerConfiguration.txt) linkistä.
 
+## SQL Server palvelutilit
+Tietokantapalvelimien keskitettyä hallintaa varte luotiin seuraavat tunnukset:
+
+| Name | Type | Description |
+|---|---|---|
+DBAgent | User | 	
+DBAnalysis | User | 	
+DBIntegration | User | 		
+DBServer | User | 		
+
+
 ## Palomuuri
 Tietokantapalvelimen paikalliseen palomuuriin on tehtysääntö `SQL Server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`
 
