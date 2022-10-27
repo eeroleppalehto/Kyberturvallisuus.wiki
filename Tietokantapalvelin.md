@@ -1,5 +1,5 @@
 # SQL server
-Verkkoon on asennettu tietokantapalvelin **DBServer1**, joka käyttää Microsoft SQL Server Standard 2019 tietokanatamoottoria.
+Verkkoon on asennettu tietokantapalvelin **DBServer1**, joka käyttää Microsoft SQL Server Standard 2019 tietokantamoottoria.
 
 ```
 Asennus hakemisto:
